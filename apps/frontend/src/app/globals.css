@@ -1,0 +1,17 @@
+/* Global stylesheet for Chirag Auto Adviser */
+
+:root {
+  --background-default: #fafafa;
+  --text-primary: #1e293b;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: var(--background-default);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
